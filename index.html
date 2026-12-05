@@ -255,10 +255,8 @@
             class="service-choices"
             aria-label="Escolha um dos três serviços da Feline"
           >
-            <a
-              class="service-choice service-choice-sitter"
-              href="pet-sitter.html#pet-sitter"
-              aria-labelledby="escolha-sitter-titulo escolha-sitter-subtitulo"
+            <article
+              class="service-choice service-choice-sitter service-choice-has-budget"
             >
               <span class="service-choice-photo">
                 <img
@@ -273,20 +271,30 @@
                 <span class="service-choice-number" aria-hidden="true">01</span>
               </span>
               <div class="service-choice-copy">
-                <h2 id="escolha-sitter-titulo">Pet Sitter</h2>
+                <h2 id="escolha-sitter-titulo">
+                  <a
+                    class="service-choice-title"
+                    href="pet-sitter.html#pet-sitter"
+                    aria-labelledby="escolha-sitter-titulo escolha-sitter-subtitulo"
+                    >Pet Sitter</a
+                  >
+                </h2>
                 <span
                   class="service-choice-subtitle"
                   id="escolha-sitter-subtitulo"
                 >
                   Atendimento a Domicílio
                 </span>
+                <a
+                  class="button service-choice-budget"
+                  href="pet-sitter.html#calculadora-pet-sitter"
+                  >Simular orçamento</a
+                >
                 <span class="service-choice-action">Conhecer o Pet Sitter</span>
               </div>
-            </a>
-            <a
-              class="service-choice service-choice-hotel"
-              href="hotel.html#hotel"
-              aria-labelledby="escolha-hotel-titulo escolha-hotel-subtitulo"
+            </article>
+            <article
+              class="service-choice service-choice-hotel service-choice-has-budget"
             >
               <span class="service-choice-photo">
                 <img
@@ -300,16 +308,28 @@
                 <span class="service-choice-number" aria-hidden="true">02</span>
               </span>
               <div class="service-choice-copy">
-                <h2 id="escolha-hotel-titulo">Hotel</h2>
+                <h2 id="escolha-hotel-titulo">
+                  <a
+                    class="service-choice-title"
+                    href="hotel.html#hotel"
+                    aria-labelledby="escolha-hotel-titulo escolha-hotel-subtitulo"
+                    >Hotel</a
+                  >
+                </h2>
                 <span
                   class="service-choice-subtitle"
                   id="escolha-hotel-subtitulo"
                 >
                   Hospedagem para Gatos
                 </span>
+                <a
+                  class="button service-choice-budget"
+                  href="hotel.html#calculadora-hotel"
+                  >Simular orçamento</a
+                >
                 <span class="service-choice-action">Conhecer o Hotel</span>
               </div>
-            </a>
+            </article>
             <a
               class="service-choice service-choice-shop"
               href="cat-shop.html#cat-shop"
