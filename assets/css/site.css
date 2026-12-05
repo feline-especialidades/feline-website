@@ -752,9 +752,14 @@
 .services-total{flex:none;display:flex;gap:11px;align-items:center;font-size:.9rem;line-height:1.3;max-width:180px;margin-bottom:5px;}
 .services-total>strong{font-family:"FelinePeach",sans-serif;display:grid;place-items:center;font-size:2.7rem;font-weight:400;background:#ffd34b;border-radius:50%;width:66px;height:66px;flex:none;}
 .service-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
-.service-choice{min-width:0;display:flex;flex-direction:column;background:#fff;border:1px solid #27313624;border-radius:19px;overflow:hidden;text-decoration:none;transition:transform .18s,box-shadow .18s;}
+.service-choice{position:relative;min-width:0;display:flex;flex-direction:column;background:#fff;border:1px solid #27313624;border-radius:19px;overflow:hidden;text-decoration:none;transition:transform .18s,box-shadow .18s;}
 .service-choice:hover{transform:translateY(-5px);box-shadow:0 11px 22px #27313618;}
 .service-choice:focus-visible{outline-offset:6px;}
+.service-choice-has-budget .service-choice-copy{position:static;}
+.service-choice-title{color:inherit;text-decoration:none;}
+.service-choice-title::after{content:"";position:absolute;inset:0;border-radius:inherit;}
+.service-choice-title:focus-visible{display:inline-block;outline:3px solid var(--focus);outline-offset:6px;border-radius:6px;}
+.service-choice-budget{position:relative;z-index:1;align-self:flex-start;margin:15px 0 13px;min-height:42px;padding:8px 16px;font-size:.82rem;}
 .service-choice-photo{position:relative;display:block;background:#dce7ee;}
 .service-choice-photo>img{aspect-ratio:5/4;width:100%;height:auto;object-fit:cover;object-position:50% 25%;}
 .service-choice-hotel .service-choice-photo>img{object-position:50% 52%;}
