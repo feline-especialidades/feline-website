@@ -1,0 +1,126 @@
+FELINE — SITE COMPLETO
+Domínio configurado: https://www.felineespecialidades.com.br
+
+COMO PUBLICAR
+
+1. Extraia o arquivo ZIP.
+2. Envie TODO o conteúdo extraído para a pasta pública da hospedagem.
+3. O arquivo index.html deve ficar na raiz pública, ao lado da pasta assets.
+4. Mantenha os nomes das pastas e dos arquivos. Não envie somente index.html.
+
+Este é um site estático. Não exige WordPress, banco de dados ou instalação
+de dependências para funcionar na hospedagem.
+
+Para uma conferência local fiel à publicação, um profissional pode executar,
+na pasta extraída, o comando:
+
+    python3 -m http.server 8000
+
+Depois, abrir http://localhost:8000. A consulta de endereço/CEP precisa de
+conexão com a internet.
+
+PÁGINAS
+
+index.html        Página inicial com os três serviços e prova social.
+pet-sitter.html   Atendimento a domicílio, perguntas e calculadora.
+hotel.html        Hotel para Gatos, perguntas e calculadora.
+quartos.html      Estrutura, três setores e os 11 quartos com fotos e legendas.
+cat-shop.html     Produtos, catálogo e informações de entrega.
+sobre.html        História, missão, visão e valores da Feline.
+feedbacks.html    Depoimentos reais já apresentados no material da Feline.
+contato.html      WhatsApp, Instagram e endereço.
+
+O QUE MUDOU
+
+- O HTML da página inicial passou de aproximadamente 20 MB para 12 KB.
+  Essa medida é apenas do HTML, antes de imagens, fontes, CSS e JavaScript.
+- As imagens passaram a ser arquivos separados, reutilizados entre páginas.
+  O pacote contém o material de todas as páginas; cada acesso usa somente
+  os arquivos necessários à página visitada. Fotos fora da tela usam
+  carregamento adiado quando apropriado.
+- As fotografias utilizadas mantêm os arquivos originais, sem recompressão.
+- As fontes da identidade visual estão separadas em arquivos de fonte web.
+- A página inicial apresenta as três opções diretamente. O conteúdo detalhado
+  ficou nas páginas correspondentes, com links normais entre elas.
+- “A Feline” foi padronizado nos textos. O amarelo mais vivo destaca os
+  botões principais de orçamento e WhatsApp.
+- O favicon usa o logo original com fundo transparente, com versões próprias
+  para a aba do navegador e para o atalho no celular.
+- A configuração de busca inclui títulos, descrições, endereços canônicos,
+  dados estruturados, sitemap.xml e robots.txt para o domínio informado.
+
+PREÇOS, CALENDÁRIOS E ATUALIZAÇÕES
+
+assets/dados/pet-sitter.js
+  Bairros, ruas, regiões comerciais, valores, adicionais, feriados e férias
+  do Pet Sitter. Mantém as regras e o mapeamento da versão anterior.
+
+assets/dados/hotel.js
+  Temporadas, diárias, descontos, adicionais, feriados e férias do Hotel.
+
+assets/dados/pagamento.js
+  Configuração de parcelamento utilizada pelo orçamento do Hotel.
+  O Pet Sitter também contém sua configuração em pet-sitter.js.
+
+Ao atualizar regras de cartão comuns aos dois serviços, revise os dois locais.
+As demais regras de cálculo foram preservadas; as alterações desta versão
+estão descritas ao final deste arquivo.
+
+As consultas de rua e CEP usam ViaCEP, além dos dados de ruas já cadastrados.
+A integração opcional com Geoapify continua no campo geocodificacao.api_key
+de pet-sitter.js, sem chave preenchida. A calculadora mantém os critérios
+de aproximação já autorizados e o aviso de atendimento exclusivo em São Carlos.
+
+Os links de orçamento preparam a mensagem no WhatsApp. A mensagem precisa
+ser enviada pelo cliente, e a equipe confirma a disponibilidade da agenda.
+
+ARQUIVOS DE ESTILO E COMPORTAMENTO
+
+assets/css/site.css    Identidade visual e adaptações para celular.
+assets/js/            Menu, galeria, carrossel, perguntas e calculadoras.
+assets/images/        Fotografias, ilustrações, logo e favicons.
+assets/fonts/         Fontes da Feline.
+
+REFERÊNCIAS UTILIZADAS NA REVISÃO
+
+Nielsen Norman Group — Scrolling and Attention:
+https://www.nngroup.com/articles/scrolling-and-attention/
+
+Google Search Central — links rastreáveis e navegação:
+https://developers.google.com/search/docs/crawling-indexing/links-crawlable
+
+web.dev — carregamento adiado de imagens e dimensões:
+https://web.dev/articles/browser-level-image-lazy-loading
+
+ATUALIZAÇÕES DESTA VERSÃO
+
+- Cartão em 1x e 2x sem juros nas duas calculadoras. A partir de 3x,
+  mantêm-se os acréscimos cadastrados e os limites de parcelamento.
+- As taxas efetivas internas continuam cadastradas. Até 2x, elas não são
+  repassadas ao cliente. A regra fica em parcelas_sem_juros, nos dois
+  arquivos de configuração de pagamento.
+- Cancelamento do Hotel: o valor da reserva não é reembolsado. Pode virar
+  crédito em outra hospedagem dentro do mesmo ano, mediante vagas.
+  A política aparece na página, no orçamento e na mensagem preparada para
+  o WhatsApp. O texto fica em politica_cancelamento de assets/dados/hotel.js;
+  mantenha também a cópia estática no hotel.html sincronizada.
+- O quadro sobre hospedagem exclusiva para gatos usa um enquadramento
+  do rosto de um gato em uma fotografia real já presente no site.
+
+VISITAS E DATAS — ATUALIZAÇÃO
+
+- Pet Sitter: a frequência aparece primeiro. Opções: 1 ou 2 visitas por dia,
+  dias alternados e dias específicos. Nos dois últimos casos, é uma visita
+  em cada dia de atendimento.
+- Dias alternados começam na data inicial e seguem a cada dois dias.
+- Dias específicos podem ser marcados e desmarcados no calendário, inclusive
+  em meses diferentes, ou incluídos pelo campo de data digitada.
+- Apenas os dias com visitas entram no total e nos adicionais. O WhatsApp
+  lista as datas de atendimento nas frequências alternada e específica.
+- Hotel e Pet Sitter aceitam datas digitadas em dd/mm/aaaa ou como 8 números
+  (por exemplo, 07122026), além da seleção pelo calendário. Datas incompletas
+  ou inválidas não geram um orçamento. Os domingos continuam bloqueados
+  para entrada e saída do Hotel.
+- Os novos componentes ficam em assets/js/date-fields.js e
+  assets/js/sitter-schedule.js. As regras e os preços permanecem nos arquivos
+  de configuração já existentes.
