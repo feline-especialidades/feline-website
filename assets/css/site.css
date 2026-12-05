@@ -659,8 +659,8 @@
 .pdf-shop-columns{display:grid;grid-template-columns:.85fr 1.25fr .65fr;gap:23px;align-items:start;}
 .pdf-category-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px 13px;padding-top:8px;}
 .pdf-category-grid a{text-align:center;text-decoration:none;min-width:0;}
-.pdf-category-grid svg{display:block;width:100%;height:auto;overflow:hidden;border-radius:17px;}
-.pdf-category-grid span{display:block;font-family:"FelinePeach",sans-serif;text-transform:uppercase;font-size:1.18rem;margin-top:12px;}
+.pdf-category-grid svg{display:block;width:100%;height:auto;overflow:hidden;border-radius:18px;}
+.pdf-category-grid span{display:block;font-family:"FelinePeach",sans-serif;text-transform:uppercase;font-size:1.18rem;margin-top:6px;background:#dcecf9;padding:10px 0 8px;}
 .pdf-delivery-paper{background:#fff2f4;border:4px solid #edc3b4;padding:26px 22px 0;position:relative;}
 .pdf-delivery-paper h3{font-family:"FelinePromo",sans-serif;font-size:1.1rem;line-height:1.25;}
 .pdf-delivery-paper h3>strong{font-size:1.9rem;}
@@ -733,7 +733,7 @@
  .pdf-security-grid{grid-template-columns:1fr;gap:32px;}.pdf-safety-paper{padding:26px;}.pdf-structure-intro h2{font-size:2.5rem;}.pdf-structure-cat{position:absolute;right:12px;bottom:4px;width:68px;height:68px;opacity:.4;}
  .pdf-room-nav{padding-block:30px;}.pdf-room-nav h2{font-size:2rem;}.pdf-room-page{padding:35px 0 75px;}.pdf-room-page h3{font-size:1.7rem;}.pdf-room-group-grid{grid-template-columns:1fr;gap:27px;}.pdf-street-moments{gap:10px;}.pdf-room-collage img{max-height:430px;}.pdf-room-areas{gap:10px;}.pdf-room-areas>div{padding:12px;}.pdf-room-areas dt{font-size:.9rem;}.pdf-room-areas dd{font-size:1.7rem;}.pdf-panorama-grid{grid-template-columns:1fr;gap:28px;}.pdf-panorama-cat{max-width:320px;margin:auto;}.pdf-panorama-cat img{max-height:350px;}.pdf-panorama-cards{gap:24px 13px;}.pdf-panorama-cards>figure{padding:7px 7px 12px;}
  .pdf-hotel-faq-grid{grid-template-columns:1fr;gap:35px;}.pdf-requirements{padding:30px 24px;max-width:520px;transform:rotate(-1deg);}.pdf-faq-paper{padding:25px 20px;}.pdf-faq-paper h2{font-size:1.65rem;gap:10px;}.pdf-question-mark{width:33px;height:33px;font-size:1.5rem;}.pdf-faq-filter{font-size:.78rem;padding:8px 12px;}.pdf-faq-rates,.pdf-faq-hours{grid-template-columns:1fr;}
- .pdf-shop-heading{flex-direction:column;align-items:flex-start;gap:18px;}.pdf-shop-heading h2{font-size:2.5rem;margin-bottom:0;}.pdf-shop-heading h2>img{width:75px;height:75px;}.pdf-shop-heading>div{text-align:left;}.pdf-whatsapp-number{font-size:1.2rem;}.pdf-shop-columns{grid-template-columns:1fr;gap:25px;}.pdf-category-grid{max-width:380px;gap:20px;}.pdf-category-grid svg{max-height:135px;}.pdf-category-grid span{font-size:1.15rem;}.pdf-delivery-paper{padding:26px 24px 0;}.pdf-shop-cat{max-width:260px;}.pdf-payment-paper{grid-column:auto;display:block;padding:30px;}.pdf-payment-paper h3{font-size:1.5rem;margin-bottom:20px;}.pdf-payment-paper p{margin-bottom:12px;}
+ .pdf-shop-heading{flex-direction:column;align-items:flex-start;gap:18px;}.pdf-shop-heading h2{font-size:2.5rem;margin-bottom:0;}.pdf-shop-heading h2>img{width:75px;height:75px;}.pdf-shop-heading>div{text-align:left;}.pdf-whatsapp-number{font-size:1.2rem;}.pdf-shop-columns{grid-template-columns:1fr;gap:25px;}.pdf-category-grid{max-width:380px;gap:20px;}.pdf-category-grid span{font-size:1.15rem;}.pdf-delivery-paper{padding:26px 24px 0;}.pdf-shop-cat{max-width:260px;}.pdf-payment-paper{grid-column:auto;display:block;padding:30px;}.pdf-payment-paper h3{font-size:1.5rem;margin-bottom:20px;}.pdf-payment-paper p{margin-bottom:12px;}
  .pdf-feedback-stats{flex-direction:column;gap:35px;padding:30px 24px;}.pdf-stat-number{font-size:2.15rem;}.pdf-press-link img{max-width:300px;}.pdf-feedback-main header h2{font-size:1.95rem;}.pdf-review-number{font-size:2.2rem;}.pdf-reviews-grid{grid-template-columns:1fr;gap:27px;}.pdf-review figcaption{font-size:1.2rem;}.pdf-review blockquote{font-size:.98rem;margin-left:0;padding:20px;}.pdf-review-source{font-size:.76rem;}.pdf-feedbacks{padding-bottom:65px;}
  .pdf-closing-grid{grid-template-columns:1fr;gap:20px;}.pdf-closing-art{max-width:340px;margin:auto;}.pdf-closing-copy h2{font-size:2.7rem;}.pdf-closing-message{font-size:1.45rem;}.pdf-quote-form-area{margin-top:30px;}.pdf-yarn{height:48px;}
 }
@@ -1492,6 +1492,7 @@ body{font-family:"FelinePromo","Trebuchet MS",sans-serif;background:var(--cream)
 .pdf-structure-polaroids figure,.pdf-requirements,.pdf-delivery-paper,.pdf-payment-paper,.construction-polaroid{box-shadow:0 6px 18px #184d7212;}
 .hotel-structure .pdf-structure-polaroids img,.room-collection .room-picture>img{object-fit:contain;object-position:center;}
 .pdf-question-mark,.pdf-number,.pdf-category-grid a,.fb-feature-paw,.ps-calc-paw{background:#dcecf9!important;color:#184d72!important;}
+.pdf-category-grid a{background:transparent!important;}
 #pet-sitter .ps-audience-highlight{background:#fffdf7;border:1px solid #5a8fb5;}
 .pdf-faq-paper,.pdf-delivery-paper,.pdf-payment-paper{background:#fffdf7;}
 .pdf-faq-filter[aria-pressed=true],.filter-button[aria-pressed=true],.hc-day.is-selected{background:#184d72;color:white;}
