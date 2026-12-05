@@ -30,6 +30,10 @@ sobre.html        História, missão, visão e valores da Feline.
 feedbacks.html    Depoimentos reais já apresentados no material da Feline.
 contato.html      WhatsApp, Instagram e endereço.
 
+llms.txt          Resumo do site em formato de texto, para ferramentas de IA
+                  entenderem os serviços, as páginas e o contato da Feline.
+                  Deve ser enviado junto com os demais arquivos, na raiz do site.
+
 O QUE MUDOU
 
 - O HTML da página inicial passou de aproximadamente 20 MB para 12 KB.
@@ -47,7 +51,7 @@ O QUE MUDOU
 - O favicon usa o logo original com fundo transparente, com versões próprias
   para a aba do navegador e para o atalho no celular.
 - A configuração de busca inclui títulos, descrições, endereços canônicos,
-  dados estruturados, sitemap.xml e robots.txt para o domínio informado.
+  dados estruturados, sitemap.xml, robots.txt e llms.txt para o domínio informado.
 
 PREÇOS, CALENDÁRIOS E ATUALIZAÇÕES
 

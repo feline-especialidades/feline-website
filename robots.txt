@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.felineespecialidades.com.br/sitemap.xml
+
+# Resumo do site para ferramentas de IA:
+# LLMs: https://www.felineespecialidades.com.br/llms.txt
