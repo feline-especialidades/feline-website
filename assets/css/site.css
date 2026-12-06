@@ -1167,7 +1167,7 @@ html:not(.js-enabled) .room-card-photo::after{display:none;}
 }
 
 
-#feedbacks.feline-reviews{padding:76px 0 68px;background:var(--cream);color:var(--ink);border-top:1px solid #c5dceb;scroll-margin-top:24px;}
+#feedbacks.feline-reviews{padding:76px 0 68px;background:var(--cream);color:var(--ink);scroll-margin-top:24px;}
 #feedbacks .fb-header{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.85fr);gap:50px;align-items:center;}
 #feedbacks .fb-eyebrow{display:flex;gap:9px;align-items:center;margin:0 0 17px;font:700 .76rem/1.5 "FelinePromo",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#376b90;}
 #feedbacks .fb-eyebrow .icon{width:19px;height:19px;}
