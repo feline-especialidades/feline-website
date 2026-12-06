@@ -517,7 +517,7 @@
 .pdf-experience section{scroll-margin-top:110px;}
 .pdf-experience .button{font-family:"FelinePromo","Trebuchet MS",sans-serif;font-weight:700;}
 .pdf-block{padding:68px 0;position:relative;overflow:hidden;}
-.pdf-blue{background:#87bbe6;}
+.pdf-blue{background:#a4cdeb;}
 .pdf-yellow{background:#ffd34b;}
 .pdf-paper{background:#ededed;}
 .pdf-art-svg{display:block;width:100%;height:auto;overflow:hidden;}
@@ -1420,8 +1420,12 @@ body{font-family:"FelinePromo","Trebuchet MS",sans-serif;background:var(--cream)
 .page-title{font:400 clamp(2.2rem,5vw,3.5rem)/1.16 "FelinePeach",sans-serif;margin:0 0 16px;}
 .page-intro{padding:42px 0 32px;background:var(--cream);}
 .page-intro p:last-child{max-width:760px;margin-bottom:0;}
+.page-breadcrumb-band{background:var(--breadcrumb-bg,var(--cream));}
 .page-breadcrumb{padding:22px 0 0;font-size:.875rem;color:#536067;}
 .page-breadcrumb a{color:var(--focus);text-underline-offset:3px;}
+.hotel-page,.about-page{--breadcrumb-bg:#ededed;}
+.sitter-page{--breadcrumb-bg:#a4cdeb;}
+.shop-page{--breadcrumb-bg:#a4cdeb;}
 .compact-footer{padding:28px 0 25px;background:#eaf4fc;border-top:1px solid #c5dceb;color:var(--ink);font-size:.875rem;}
 .compact-footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:24px;align-items:start;}
 .compact-footer p{margin:5px 0;}
