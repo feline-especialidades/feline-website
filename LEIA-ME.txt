@@ -52,6 +52,9 @@ O QUE MUDOU
   para a aba do navegador e para o atalho no celular.
 - A configuração de busca inclui títulos, descrições, endereços canônicos,
   dados estruturados, sitemap.xml, robots.txt e llms.txt para o domínio informado.
+- As imagens de compartilhamento em WhatsApp e redes sociais ficam em
+  assets/images/compartilhamento/: 1200x630 para Open Graph e 1200x675 para
+  Twitter/X. Para refazê-las, execute scripts/generate-social-images.py.
 
 PREÇOS, CALENDÁRIOS E ATUALIZAÇÕES
 
