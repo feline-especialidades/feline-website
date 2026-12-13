@@ -1582,10 +1582,11 @@ body{font-family:"FelinePromo","Trebuchet MS",sans-serif;background:var(--cream)
 .feline-curious-question{position:absolute;right:-6px;top:-8px;display:grid;place-items:center;width:32px;height:36px;border:2px solid #fffdf7;border-radius:12px 12px 12px 3px;background:#dcecf9;color:#184d72;font:700 1.4rem/1 "FelinePeach",sans-serif;}
 .pdf-only-cats .feline-curious-heading h3{display:block;margin:0;font-size:1.125rem;line-height:1.45;min-width:0;}
 .pdf-only-cats>p{font-size:1rem;line-height:1.65;}
-.hotel-cancellation-notice{padding:24px 0 0;background:var(--cream);}
-.hotel-cancellation-card{padding:20px 24px;border:1px solid #a4c2d8;border-radius:16px;background:#eef6fc;}
-.hotel-cancellation-card h2{margin:0 0 10px;font:400 1.8rem/1.2 "FelinePeach",sans-serif;color:#184d72;}
-.hotel-cancellation-card p{margin:0;font-size:1rem;line-height:1.7;}
+.hotel-cancellation-notice{margin-top:24px;padding-top:22px;border-top:1px solid #c5dceb;background:transparent;}
+.hotel-rooms-link .wrap.hotel-cancellation-inner{display:grid;grid-template-columns:.65fr 1.35fr;gap:32px;align-items:start;}
+.hotel-cancellation-inner h2{margin:0;font:400 clamp(1.5rem,2vw,1.8rem)/1.25 "FelinePeach",sans-serif;color:#184d72;}
+.hotel-cancellation-inner p{margin:0;font-size:.95rem;line-height:1.7;}
+@media(max-width:700px){.hotel-rooms-link .wrap.hotel-cancellation-inner{grid-template-columns:1fr;gap:8px;}}
 .hc-cancellation-note{margin:0 0 20px;padding:17px;border-left:4px solid #589fd1;border-radius:0 12px 12px 0;background:#edf6fd;}
 .hc-calculator .hc-cancellation-note h5{margin:0 0 7px;font:700 1rem/1.5 "FelinePromo",sans-serif;}
 .hc-calculator .hc-cancellation-note p{margin:0;font-size:.9375rem;line-height:1.7;}
@@ -1654,7 +1655,6 @@ body{font-family:"FelinePromo","Trebuchet MS",sans-serif;background:var(--cream)
  .feline-curious-portrait{width:80px;height:80px;}
  .feline-curious-question{width:29px;height:32px;font-size:1.25rem;}
  .pdf-only-cats .feline-curious-heading h3{font-size:1rem;}
- .hotel-cancellation-card{padding:18px;}
  .hc-cancellation-note{padding:15px 13px;}
 }
 
