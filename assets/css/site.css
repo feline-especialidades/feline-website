@@ -1431,6 +1431,8 @@ body{font-family:"FelinePromo","Trebuchet MS",sans-serif;background:var(--cream)
 .compact-footer p{margin:5px 0;}
 .compact-footer strong{display:block;font-size:1rem;margin-bottom:9px;}
 .compact-footer a{display:inline-flex;align-items:center;min-height:40px;color:var(--ink);text-underline-offset:3px;}
+.compact-footer .footer-map-link{gap:8px;min-height:44px;text-underline-offset:4px;}
+.compact-footer .footer-map-link .icon{width:18px;height:18px;flex:none;color:var(--focus);}
 .compact-footer nav{display:flex;flex-direction:column;align-items:flex-start;}
 .compact-footer .footer-brand{display:flex;gap:12px;align-items:center;margin-bottom:12px;}
 .compact-footer .footer-brand img{width:52px;height:52px;object-fit:contain;}
