@@ -4,6 +4,7 @@
       --blue-soft: #e9f3fc;
       --yellow: #f1d78e;
       --yellow-bright: #ffd34b;
+      --star-gold: #e0a800;
       --cream: #fffcf5;
       --paper: #ffffff;
       --ink: #273136;
@@ -1180,7 +1181,7 @@ html:not(.js-enabled) .room-card-photo::after{display:none;}
 #feedbacks .fb-trust-numbers span{display:block;font:700 .73rem/1.6 "FelinePromo",sans-serif;margin-top:5px;}
 #feedbacks .fb-trust-numbers small{display:block;font:400 .65rem/1.6 "FelinePromo",sans-serif;color:#536067;margin-top:2px;}
 #feedbacks .fb-rating{position:relative;text-align:center;background:#dcecf9;border:1px solid #a4c2d8;border-radius:26px;padding:27px 24px 25px;}
-#feedbacks .fb-stars{display:inline-block;white-space:nowrap;letter-spacing:4px;color:#ffd34b;-webkit-text-stroke:.6px #8d701d;font:400 1.2rem/1.2 Arial,sans-serif;}
+#feedbacks .fb-stars{display:inline-block;white-space:nowrap;letter-spacing:4px;color:var(--star-gold);font:400 1.2rem/1.2 Arial,sans-serif;}
 #feedbacks .fb-rating>.fb-stars{font-size:2rem;letter-spacing:6px;margin-bottom:5px;}
 #feedbacks .fb-rating-score{display:flex;gap:9px;align-items:baseline;justify-content:center;color:#184d72;margin:0 0 6px;font:400 6.6rem/.96 "FelinePeach",sans-serif;}
 #feedbacks .fb-rating-score>span{font:400 1.5rem/1.3 "FelinePeach",sans-serif;}
@@ -1447,7 +1448,7 @@ body{font-family:"FelinePromo","Trebuchet MS",sans-serif;background:var(--cream)
 .home-page .services-lead{max-width:900px;font-size:1rem;line-height:1.6;margin-bottom:0;}
 .home-trust-line{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:12px;font-size:.9375rem;line-height:1.45;font-weight:700;color:#184d72;text-decoration:none;}
 .home-trust-line:hover{text-decoration:underline;text-underline-offset:4px;}
-.home-trust-line .rating-stars{color:#7a5508;font-size:.9rem;letter-spacing:2px;line-height:1;}
+.home-trust-line .rating-stars{color:var(--star-gold);font-size:.9rem;letter-spacing:2px;line-height:1;}
 .home-page .service-choices{gap:22px;}
 .home-page .service-choice{border:1px solid #bbd1e2;box-shadow:0 6px 18px #184d7210;border-radius:18px;transform:none;}
 .home-page .service-choice-photo{aspect-ratio:4/3;}
@@ -1462,7 +1463,7 @@ body{font-family:"FelinePromo","Trebuchet MS",sans-serif;background:var(--cream)
 .home-trust-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;text-align:center;}
 .home-trust strong{display:block;font:700 1.6rem/1.25 "FelinePromo",sans-serif;}
 .home-trust p{margin:7px 0 0;font-size:.9375rem;}
-.rating-stars{color:#7a5508;letter-spacing:3px;font-size:1.1rem;}
+.rating-stars{color:var(--star-gold);letter-spacing:3px;font-size:1.1rem;}
 .home-review{padding:35px 0 40px;}
 .home-review-grid{display:grid;grid-template-columns:1fr 1.7fr;gap:44px;align-items:center;}
 .home-review h2{font:400 clamp(1.9rem,3vw,2.7rem)/1.2 "FelinePeach",sans-serif;margin:0 0 16px;}
@@ -1474,7 +1475,7 @@ body{font-family:"FelinePromo","Trebuchet MS",sans-serif;background:var(--cream)
 .home-review-author{display:flex;align-items:center;gap:12px;}
 .home-review-author img{width:44px;height:44px;flex:none;border-radius:50%;object-fit:cover;}
 .home-review-author-copy{display:flex;flex-direction:column;gap:2px;min-width:0;}
-.home-review-stars{color:#7a5508;font-size:.85rem;letter-spacing:2px;line-height:1;}
+.home-review-stars{color:var(--star-gold);font-size:.85rem;letter-spacing:2px;line-height:1;}
 .home-review-author strong{font-size:.9375rem;line-height:1.3;color:var(--ink);}
 .home-review-author-copy>span:last-child{font-size:.8125rem;line-height:1.45;color:#536067;}
 .home-review-author a{color:var(--focus);text-underline-offset:3px;}
@@ -1524,7 +1525,7 @@ body{font-family:"FelinePromo","Trebuchet MS",sans-serif;background:var(--cream)
 .room-collection .hotel-room-caption .hotel-room-area{background:#eaf4fc;}
 .ps-calc-result,.hc-result{background:#f1f6fa;border-color:#a5bfd3;}
 .ps-calculator,.hc-calculator{box-shadow:0 6px 18px #184d7212;}
-.pdf-stat-number,.fb-stars,#feedbacks .fb-stars{color:#9a7012;}
+.pdf-stat-number{color:#9a7012;}
 #feedbacks .fb-feature-paw{transform:none;}
 .ps-outside-notice{background:#eaf4fc;border-color:#7ea9c8;}
 .ps-outside-icon{background:#dcecf9;}
