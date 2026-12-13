@@ -1549,6 +1549,7 @@ body{font-family:"FelinePromo","Trebuchet MS",sans-serif;background:var(--cream)
  .home-page .service-choice{grid-template-columns:104px minmax(0,1fr);min-height:116px;border-radius:14px;}
  .home-page .service-choice-photo{aspect-ratio:auto;}
  .home-page .service-choice-photo img{position:absolute;inset:0;object-fit:cover;}
+ .home-page .service-choice-sitter .service-choice-photo img{object-position:35% 25%;}
  .home-page .service-choice-copy{padding:12px 15px;}
  .home-page .service-choice-copy h2{font-size:1.4rem;margin-bottom:4px;}
  .home-page .service-choice-subtitle{font-size:.8125rem;line-height:1.4;margin-bottom:7px;}
