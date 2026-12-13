@@ -71,6 +71,27 @@
       sizes="180x180"
       href="assets/images/favicon-180.png"
     />
+    <link
+      rel="preload"
+      href="assets/fonts/feline-peach-6bc77583.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/feline-promo-f6b37eb3.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/feline-promo-bold-1dac6c13.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
     <link rel="stylesheet" href="assets/css/site.css" />
     <script>
       document.documentElement.classList.add("js-enabled");
@@ -210,7 +231,11 @@
     </div>
     <header class="site-header">
       <div class="wrap header-inner">
-        <a class="brand" href="index.html" aria-label="Feline, início">
+        <a
+          class="brand"
+          href="index.html"
+          aria-label="Feline | Especialidades para Gatos — início"
+        >
           <img
             src="assets/images/feline-logo-130.webp"
             alt="Logo da Feline"
@@ -266,16 +291,26 @@
         <div class="wrap">
           <div class="services-heading">
             <div>
+              <p class="page-kicker">São Carlos · desde 2017</p>
               <h1 id="servicos-titulo">
-                Nossos
-                <span>serviços</span>
+                Cuidado especializado
+                <span>para gatos</span>
               </h1>
               <p class="services-lead">
-                Oferecemos diferentes serviços especializados para um público e
-                nicho tão carente, os Felinos. O objetivo é que você escolha o
-                serviço que melhor atenda a sua rotina e as características do
-                seu gatinho 😻
+                Pet Sitter a domicílio, hotel para gatos e Cat Shop. Escolha o
+                serviço e simule seu orçamento em poucos minutos.
               </p>
+              <a
+                class="home-trust-line"
+                href="https://g.co/kgs/SkWYQL9"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span class="rating-stars" aria-hidden="true">★★★★★</span>
+                <span>
+                  <strong>5,0 no Google</strong> · +500 clientes de Pet Sitter
+                </span>
+              </a>
             </div>
           </div>
           <nav
@@ -417,8 +452,10 @@
             <p>hospedagens</p>
           </div>
           <div>
-            <strong class="rating-stars" aria-label="5 estrelas">★★★★★</strong>
-            <p>avaliações das famílias</p>
+            <strong class="rating-stars" role="img" aria-label="5 estrelas"
+              >★★★★★</strong
+            >
+            <p>avaliações no Google</p>
           </div>
         </div>
       </section>
@@ -426,21 +463,43 @@
         <div class="wrap home-review-grid">
           <div>
             <h2>Cuidado que conquista confiança.</h2>
-            <a class="button secondary secondary" href="feedbacks.html">
+            <a class="button secondary" href="feedbacks.html">
               Conheça os feedbacks
             </a>
           </div>
-          <figure>
+          <figure class="home-review-card">
             <blockquote>
               <p>
                 “Experiência maravilhosa, precisei que visitasse minha gatinha
                 filhote duas vezes por dia durante 3 dias e todo o cuidado foi
                 impecável.”
               </p>
-              <figcaption>
-                Mariana Vieira · depoimento apresentado no material da Feline
-              </figcaption>
             </blockquote>
+            <figcaption class="home-review-author">
+              <img
+                src="assets/images/feline-imagem-1155ea97.webp"
+                alt=""
+                width="44"
+                height="44"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="home-review-author-copy">
+                <span class="home-review-stars" aria-hidden="true"
+                  >★★★★★</span
+                >
+                <strong>Mariana Vieira</strong>
+                <span>
+                  Cliente de Pet Sitter ·
+                  <a
+                    href="https://g.co/kgs/SkWYQL9"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >avaliação no Google</a
+                  >
+                </span>
+              </span>
+            </figcaption>
           </figure>
         </div>
       </section>
